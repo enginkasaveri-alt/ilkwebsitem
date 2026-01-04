@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cosmos Game Center</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <a href="https://wa.me/905555555555" target="_blank" class="whatsapp-float">
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 448 512"
+        fill="white"
+        width="30"
+      >
+        <path
+          d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-26.6l-6.7-4.2-69.8 18.3 18.6-68.1-4.4-6.9c-18.3-29.4-28-63.3-28-97.6 0-101.9 83-185 185-185 49.5 0 96 19.3 131 54.3 35 35.1 54.3 81.6 54.3 131.1 0 101.9-82.9 185-185 185zm101-138.1c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7 .9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"
+        />
+      </svg>
+    </a>
+
+    <div class="side-nav">
+      <div class="nav-line"></div>
+      <a href="#home" class="nav-dot active" data-id="home"></a>
+      <a href="#about" class="nav-dot" data-id="about"></a>
+      <a href="#zones" class="nav-dot" data-id="zones"></a>
+      <a href="#specs" class="nav-dot" data-id="specs"></a>
+      <a href="#gallery" class="nav-dot" data-id="gallery"></a>
+      <a href="#faq" class="nav-dot" data-id="faq"></a>
+      <a href="#contact" class="nav-dot" data-id="contact"></a>
+    </div>
+
+    <header class="header">
+      <nav class="navbar">
+        <a href="#home" class="logo">COSMOS<span>.</span></a>
+        <ul class="nav-links">
+          <li>
+            <a href="#home" class="nav-link active" data-id="home">ANA SAYFA</a>
+          </li>
+          <li>
+            <a href="#about" class="nav-link" data-id="about">HAKKIMIZDA</a>
+          </li>
+          <li><a href="#zones" class="nav-link" data-id="zones">ARENA</a></li>
+          <li>
+            <a href="#specs" class="nav-link" data-id="specs">SİSTEMLER</a>
+          </li>
+          <li>
+            <a href="#gallery" class="nav-link" data-id="gallery">GALERİ</a>
+          </li>
+          <li><a href="#faq" class="nav-link" data-id="faq">S.S.S</a></li>
+          <li>
+            <a href="#contact" class="nav-link" data-id="contact">İLETİŞİM</a>
+          </li>
+        </ul>
+        <div class="hamburger">
+          <svg viewBox="0 0 100 80" width="30" height="30" fill="white">
+            <rect width="100" height="10"></rect>
+            <rect y="30" width="100" height="10"></rect>
+            <rect y="60" width="100" height="10"></rect>
+          </svg>
+        </div>
+        <a href="#contact" class="btn-rez desktop-res">REZERVASYON</a>
+      </nav>
+    </header>
+
+    <div class="mobile-menu">
+      <a href="#home">Ana Sayfa</a>
+      <a href="#zones">Oyunlar</a>
+      <a href="#contact">İletişim</a>
+    </div>
+
+    <section id="home" class="section hero-bg">
+      <div class="hero-content">
+        <h1 class="mega-title gradient-text">COSMOS GAME CENTER</h1>
+        <p class="slogan">PC • PS5 • SIM RACING</p>
+        <div class="hero-btns">
+          <a href="#specs" class="cat-btn">
+            <svg width="20" fill="white" viewBox="0 0 512 512">
+              <path d="M0 32h512v384H0V32zm144 416h224v32H144v-32z" />
+            </svg>
+            ESPOR PC
+          </a>
+          <a href="#specs" class="cat-btn">
+            <svg width="20" fill="white" viewBox="0 0 640 512">
+              <path
+                d="M192 64C86 64 0 150 0 256S86 448 192 448H448c106 0 192-86 192-192S554 64 448 64H192zM64 256c0-70.7 57.3-128 128-128H448c70.7 0 128 57.3 128 128s-57.3 128-128 128H192c-70.7 0-128-57.3-128-128zm96-32h32v32c0 8.8-7.2 16-16 16s-16-7.2-16-16V224zM480 224c8.8 0 16 7.2 16 16s-7.2 16-16 16-16-7.2-16-16 7.2-16 16-16zM416 256c8.8 0 16 7.2 16 16s-7.2 16-16 16-16-7.2-16-16 7.2-16 16-16z"
+              />
+            </svg>
+            PS5 LOUNGE
+          </a>
+          <a href="#specs" class="cat-btn">
+            <svg width="20" fill="white" viewBox="0 0 512 512">
+              <path
+                d="M135.2 117.4L109.1 192H402.9l-26.1-74.6C372.3 104.6 360.2 96 346.6 96H165.4c-13.6 0-25.7 8.6-30.2 21.4zM39.6 196.8L74.8 96.3C88.3 57.8 124.6 32 165.4 32H346.6c40.8 0 77.1 25.8 90.6 64.3l35.2 100.5c23.2 9.6 39.6 32.5 39.6 59.2V400c0 26.5-21.5 48-48 48H448V416H64v32H48c-26.5 0-48-21.5-48-48V256c0-26.7 16.4-49.6 39.6-59.2zM128 288a32 32 0 1 0 -64 0 32 32 0 1 0 64 0zm288 32a32 32 0 1 0 0-64 32 32 0 1 0 0 64z"
+              />
+            </svg>
+            SIM RACING
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title gradient-text">HAKKIMIZDA</h2>
+        <div class="glass-card about-card">
+          <p>
+            Cosmos Game Center, standart bir internet kafenin ötesinde,
+            profesyonel oyuncular için tasarlanmış yüksek performanslı bir
+            e-spor merkezidir. En yeni nesil donanımlar, ultra hızlı fiber
+            internet ve özel olarak tasarlanmış VIP odalarımızla oyun
+            deneyiminizi maksimuma çıkarıyoruz.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="zones" class="section">
+      <div class="container">
+        <h2 class="section-title gradient-text">OYUN ALANLARI</h2>
+        <div class="grid-3">
+          <div class="card">
+            <div class="icon-circle">
+              <svg width="40" fill="white" viewBox="0 0 448 512">
+                <path
+                  d="M48 24C48 10.7 37.3 0 24 0S0 10.7 0 24V64 350.5 400v88c0 13.3 10.7 24 24 24s24-10.7 24-24V388l80.3-20.1c41.1-10.3 84.6-5.5 122.5 13.4c44.2 22.1 95.5 24.8 141.7 7.4l34.7-13c12.5-4.7 20.8-16.6 20.8-30V66.1c0-23-24.2-38-44.8-27.7l-9.6 4.8c-46.3 23.2-100.8 23.2-147.1 0c-35.1-17.6-75.4-22-113.5-12.5L48 52V24zm0 77.5l96.6-24.2c27-6.7 55.5-3.6 80.4 8.9c57.9 28.9 125.9 28.9 183.8 0l2.4-1.2V288.9l-2.4 .9c-57.9 21.7-121.4 18-175.7-10.1c-36.3-18.7-78.3-23.7-118.4-13.7L48 283.5V101.5z"
+                />
+              </svg>
+            </div>
+            <h3>SIM RACING</h3>
+            <p>Fanatec Direct Drive sistemler ile pistin tozunu attırın.</p>
+          </div>
+          <div class="card">
+            <div class="icon-circle">
+              <svg width="40" fill="white" viewBox="0 0 576 512">
+                <path
+                  d="M575.8 255.5c0 18-15 32.1-32 32.1h-32l.7 160.2c0 2.7-.2 5.4-.5 8.1V472c0 22.1-17.9 40-40 40H456c-1.1 0-2.2 0-3.3-.1c-1.4 .1-2.8 .1-4.2 .1H416 392c-22.1 0-40-17.9-40-40V448 384c0-17.7-14.3-32-32-32H256c-17.7 0-32 14.3-32 32v64 24c0 22.1-17.9 40-40 40H160 128.1c-1.5 0-3-.1-4.5-.2c-1.2 .1-2.4 .2-3.6 .2H104c-22.1 0-40-17.9-40-40V360c0-.9 0-1.9 .1-2.8V287.6H32c-18 0-32-14-32-32.1c0-9 3-17 10-24L266.4 8c7-7 13-8 22-8s15 1 21 7L564.8 231.5c8 7 12 15 11 24z"
+                />
+              </svg>
+            </div>
+            <h3>PS5 LOUNGE</h3>
+            <p>4K HDR TV'ler ve rahat deri koltuklar eşliğinde konsol keyfi.</p>
+          </div>
+          <div class="card">
+            <div class="icon-circle">
+              <svg width="40" fill="white" viewBox="0 0 384 512">
+                <path
+                  d="M0 352c0 88.4 71.6 160 160 160h64c88.4 0 160-71.6 160-160V224H0v128zM176 0H208c88.4 0 160 71.6 160 160v32H16V160C16 71.6 87.6 0 176 0zM192 64c17.7 0 32 14.3 32 32s-14.3 32-32 32s-32-14.3-32-32s14.3-32 32-32z"
+                />
+              </svg>
+            </div>
+            <h3>ESPOR ARENA</h3>
+            <p>RTX 4090 ekran kartları ve 360Hz monitörlerle rekabet.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="specs" class="section">
+      <div class="container">
+        <h2 class="section-title gradient-text">DONANIM GÜCÜ</h2>
+        <div class="grid-3">
+          <div class="card spec-card">
+            <div class="spec-header">
+              <svg width="30" fill="#f59e0b" viewBox="0 0 512 512">
+                <path d="M0 32h512v384H0V32zm144 416h224v32H144v-32z" />
+              </svg>
+              <h3>PC ÖZELLİKLERİ</h3>
+            </div>
+            <ul class="spec-list">
+              <li><span>GPU</span> <strong>RTX 4090 24GB</strong></li>
+              <li><span>CPU</span> <strong>Intel Core i9 14900K</strong></li>
+              <li><span>RAM</span> <strong>64GB DDR5</strong></li>
+            </ul>
+          </div>
+          <div class="card spec-card">
+            <div class="spec-header">
+              <svg width="30" fill="#f59e0b" viewBox="0 0 640 512">
+                <path
+                  d="M192 64C86 64 0 150 0 256S86 448 192 448H448c106 0 192-86 192-192S554 64 448 64H192zM64 256c0-70.7 57.3-128 128-128H448c70.7 0 128 57.3 128 128s-57.3 128-128 128H192c-70.7 0-128-57.3-128-128zm96-32h32v32c0 8.8-7.2 16-16 16s-16-7.2-16-16V224zM480 224c8.8 0 16 7.2 16 16s-7.2 16-16 16-16-7.2-16-16 7.2-16 16-16zM416 256c8.8 0 16 7.2 16 16s-7.2 16-16 16-16-7.2-16-16 7.2-16 16-16z"
+                />
+              </svg>
+              <h3>PS5 DONANIM</h3>
+            </div>
+            <ul class="spec-list">
+              <li><span>Konsol</span> <strong>PS5 Pro</strong></li>
+              <li><span>TV</span> <strong>LG OLED 4K</strong></li>
+              <li><span>Kol</span> <strong>DualSense Edge</strong></li>
+            </ul>
+          </div>
+          <div class="card spec-card">
+            <div class="spec-header">
+              <svg width="30" fill="#f59e0b" viewBox="0 0 512 512">
+                <path
+                  d="M135.2 117.4L109.1 192H402.9l-26.1-74.6C372.3 104.6 360.2 96 346.6 96H165.4c-13.6 0-25.7 8.6-30.2 21.4zM39.6 196.8L74.8 96.3C88.3 57.8 124.6 32 165.4 32H346.6c40.8 0 77.1 25.8 90.6 64.3l35.2 100.5c23.2 9.6 39.6 32.5 39.6 59.2V400c0 26.5-21.5 48-48 48H448V416H64v32H48c-26.5 0-48-21.5-48-48V256c0-26.7 16.4-49.6 39.6-59.2zM128 288a32 32 0 1 0 -64 0 32 32 0 1 0 64 0zm288 32a32 32 0 1 0 0-64 32 32 0 1 0 0 64z"
+                />
+              </svg>
+              <h3>SIM KOKPİT</h3>
+            </div>
+            <ul class="spec-list">
+              <li><span>Base</span> <strong>Fanatec DD2</strong></li>
+              <li><span>Pedal</span> <strong>Heusinkveld</strong></li>
+              <li><span>Ekran</span> <strong>3x 32" Kavisli</strong></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section">
+      <div class="container">
+        <h2 class="section-title gradient-text">GALERİ</h2>
+        <div class="slider-wrapper">
+          <div class="slide active">
+            <img
+              src="https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=1200"
+              alt="Espor"
+            />
+            <div class="slide-caption">ESPOR ARENASI</div>
+          </div>
+          <div class="slide">
+            <img
+              src="https://images.unsplash.com/photo-1593305841991-05c29736cec7?q=80&w=1200"
+              alt="PS5"
+            />
+            <div class="slide-caption">PS5 VIP LOUNGE</div>
+          </div>
+          <div class="slide">
+            <img
+              src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?q=80&w=1200"
+              alt="Sim"
+            />
+            <div class="slide-caption">SIM RACING KOKPİT</div>
+          </div>
+          <div class="slide">
+            <img
+              src="https://images.unsplash.com/photo-1592478411213-61535fdd861d?q=80&w=1200"
+              alt="VR"
+            />
+            <div class="slide-caption">VR DENEYİM ALANI</div>
+          </div>
+
+          <button class="slider-arrow prev" id="prevBtn">
+            <svg width="20" fill="white" viewBox="0 0 320 512">
+              <path
+                d="M9.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l192 192c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L77.3 256 246.6 86.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-192 192z"
+              />
+            </svg>
+          </button>
+          <button class="slider-arrow next" id="nextBtn">
+            <svg width="20" fill="white" viewBox="0 0 320 512">
+              <path
+                d="M310.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-192 192c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L242.7 256 73.4 86.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l192 192z"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container" style="max-width: 800px">
+        <h2 class="section-title gradient-text">S.S.S</h2>
+        <div class="faq-container">
+          <div class="faq-item">
+            <button class="faq-btn">
+              Rezervasyon yapmam gerekiyor mu? <span class="arrow">▼</span>
+            </button>
+            <div class="faq-content">
+              <p>
+                Hafta sonları yoğunluktan dolayı rezervasyon yapmanızı öneririz.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-btn">
+              Kendi ekipmanımı getirebilir miyim? <span class="arrow">▼</span>
+            </button>
+            <div class="faq-content">
+              <p>
+                Evet, kendi mouse, klavye veya kulaklığınızı getirebilirsiniz.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title gradient-text">İLETİŞİM</h2>
+        <div class="contact-grid">
+          <div class="info-box">
+            <div class="info-item">
+              <div class="icon-small">
+                <svg width="15" fill="#f59e0b" viewBox="0 0 384 512">
+                  <path
+                    d="M215.7 499.2C267 435 384 279.4 384 192C384 86 298 0 192 0S0 86 0 192c0 87.4 117 243 168.3 307.2c12.3 15.3 35.1 15.3 47.4 0zM192 128a64 64 0 1 1 0 128 64 64 0 1 1 0-128z"
+                  />
+                </svg>
+              </div>
+              <div>
+                <h4>ADRES</h4>
+                <p>Oyun Mahallesi, Espor Caddesi No:1</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="icon-small">
+                <svg width="15" fill="#f59e0b" viewBox="0 0 512 512">
+                  <path
+                    d="M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.1 30.2 0 46 0 64C0 311.4 200.6 512 448 512c18 0 33.8-12.1 38.6-29.5l24-88c5.3-19.4-4.6-39.7-23.2-47.4l-96-40c-16.3-6.8-35.2-2.1-46.3 11.6L304.7 368C234.3 334.7 177.3 277.7 144 207.3L193.3 167c13.7-11.2 18.4-30 11.6-46.3l-40-96z"
+                  />
+                </svg>
+              </div>
+              <div>
+                <h4>TELEFON</h4>
+                <p>0555 555 55 55</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="icon-small">
+                <svg width="15" fill="#f59e0b" viewBox="0 0 512 512">
+                  <path
+                    d="M464 256A208 208 0 1 1 48 256a208 208 0 1 1 416 0zM0 256a256 256 0 1 0 512 0A256 256 0 1 0 0 256zM232 120V256c0 8 4 15.5 10.7 20l96 64c11 7.4 25.9 4.4 33.3-6.7s4.4-25.9-6.7-33.3L280 243.2V120c0-13.3-10.7-24-24-24s-24 10.7-24 24z"
+                  />
+                </svg>
+              </div>
+              <div>
+                <h4>ÇALIŞMA SAATLERİ</h4>
+                <p>
+                  Hafta İçi: 10:00 - 02:00<br />
+                  Hafta Sonu: 09:00 - 04:00
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="map-box">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3011.6504900140226!2d29.0232533!3d40.9902677!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cab867c293672b%3A0x6e26829747d9280!2sKad%C4%B1k%C3%B6y%2C%20Istanbul!5e0!3m2!1sen!2str!4v1700000000000!5m2!1sen!2str"
+              width="100%"
+              height="100%"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+            ></iframe>
+          </div>
+        </div>
+        <div class="copy">© 2024 Cosmos Game Center.</div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
